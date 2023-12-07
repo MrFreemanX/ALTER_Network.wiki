@@ -1,0 +1,35 @@
+Welcome to the ALTER Network wiki!
+
+Please see the branding assets of ALTER Network.
+
+ALTER Logos
+<img width="1258" alt="Screenshot 2023-12-07 at 22 34 33" src="https://github.com/MrFreemanX/ALTER_Network/assets/153235148/326ec785-8d80-4cf7-86bf-3f8bec95026c">
+
+Light contrast version
+PNG / SVG
+Dark contrast version
+PNG / SVG
+Monochromatic version
+PNG / SVG
+
+
+<img width="729" alt="Screenshot 2023-12-07 at 22 36 34" src="https://github.com/MrFreemanX/ALTER_Network/assets/153235148/c37f0139-b4dc-4101-b7e4-60df87afef97">
+Primary
+#7136CD
+Secondary
+#CABEFD
+Background
+#FFFFFF
+Background
+#000000
+
+Typography
+Sora
+H1
+https://fonts.google.com/specimen/Sora
+
+Catamaran
+Paragraph
+https://fonts.google.com/specimen/Catamaran
+***
+
